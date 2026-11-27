@@ -37,7 +37,7 @@ No LinkedIn tool is completely risk-free. Here is how TalkToHumans keeps the ris
 
 - **Human pace, enforced.** Every action type has its own conservative daily limit and a slightly random gap between actions, so nothing goes out in bursts. Limits belong to the LinkedIn account, so every teammate and every agent shares them. Nobody can raise them, not even your agent.
 - **Cache-based sync.** Your agent reads a synced copy of your LinkedIn data, not LinkedIn itself. Ask it 100 questions about your inbox and your account sees the same activity as one, with no hopping from profile to profile. The background sync that fills that copy is paced the same way.
-- **Posts and searches skip your account.** Posts, comments, the people engaging with them and people searches come from a data provider, never from your LinkedIn session.
+- **Posts and searches skip your account.** Posts, comments, the people engaging with them, and people and job searches come from a data provider, never from your LinkedIn session.
 - **Runs in your browser.** LinkedIn actions go through the browser you already use. No cloud automation, no proxy IPs and no virtual browsers acting on your behalf.
 - **Work in the chat, the app or LinkedIn.** Everything your agent does also lands in the TalkToHumans app and in panels embedded in LinkedIn's own pages. Check conversations, see what's scheduled and take over by hand wherever you are.
 - **Drafts only.** The MCP can write a reply or stage a full follow-up sequence. Nothing goes out until you hit send.
@@ -54,6 +54,7 @@ Founders, consultants, sales teams and agencies use it for these jobs, most comm
 - **Leads already in your network.** Describe your ideal customer, and your agent scores your connections. They're already connected to you, so you can message them today.
 - **Coffees on your next trip.** See the people in the city you're visiting on a map, and get coffee invites drafted, to network or sell.
 - **Leads from post comments.** Find posts on a topic or by a competitor, and import the people who commented or reacted, each with a signal saying how.
+- **Companies hiring for what you solve.** Find job posts whose description names the problem you solve, then the people who'd buy at those companies, each with the job as a signal.
 - **Organize your inbox.** Set up tags and inboxes that fit your business, then tag hundreds of contacts the way your team already works.
 - **What works in your outbound.** Analyze acceptance rates, reply rates and templates, from connection request to booked meeting, and what to change next.
 - **Score leads by ICP.** Fill an ICP score for every contact, so you can sort them by best fit.
@@ -226,7 +227,7 @@ https://api.talktohumans.app/mcp
 | Accounts | `list_accounts`, `get_credit_balance` |
 | Conversations | `list_conversations`, `list_messages`, `write_message_draft`, `upload_file` |
 | Contacts | `list_contacts`, `search_people`, `import_contacts`, `get_import_progress`, `update_contact`, `delete_contacts`, `list_field_definitions`, `create_field_definition`, `list_tags`, `update_tag`, `delete_tag`, `create_signals` |
-| Companies | `list_companies` |
+| Companies | `list_companies`, `search_jobs` |
 | Content | `list_content`, `search_posts`, `find_content`, `import_content`, `import_content_engagers`, `track_content`, `update_content` |
 | Enrichment | `enrich_profile`, `find_email`, `find_phone` |
 | Views | `list_views`, `create_view`, `update_view`, `delete_view` |
