@@ -1,12 +1,12 @@
 <a href="https://www.talktohumans.app/?utm_source=github&utm_medium=readme&utm_campaign=linkedin-mcp"><img src="assets/banner.png" alt="LinkedIn MCP server by TalkToHumans: connect Claude, ChatGPT, Codex, Cursor and n8n to your LinkedIn inbox, network, leads and activity" width="100%"/></a>
 
-# LinkedIn MCP Server
+# LinkedIn MCP Server: read DMs, draft replies, never sends
 
 **The safest LinkedIn MCP for your Agents.** 
 
 Connect Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code or any remote MCP client to your own LinkedIn account. 
 
-Your agent reads your LinkedIn conversations, searches your network, enriches profiles with email and phone, and drafts the messages. You review them and hit send.
+Your agent reads your LinkedIn conversations, searches your network, enriches profiles with email and phone, and drafts the replies. You review them and hit send: the MCP never sends on its own.
 
 [![Website](https://img.shields.io/badge/Website-talktohumans.app-blue)](https://www.talktohumans.app/?utm_source=github&utm_medium=readme&utm_campaign=linkedin-mcp)
 [![Docs](https://img.shields.io/badge/Docs-MCP%20setup-green)](https://www.talktohumans.app/docs/developers/mcp)
